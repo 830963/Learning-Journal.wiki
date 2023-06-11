@@ -1,0 +1,2 @@
+I found lot of videos and short clips for HTML and CSS. 
+Some sort of tips I learned in web design and I visited so many websites online that holds huge material. I have concluded that this approach of learning could be effective.
